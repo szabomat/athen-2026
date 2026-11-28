@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Athén 2026 – magyar útikönyv",
+  "short_name": "Athén 2026",
+  "lang": "hu",
+  "description": "Ráérős napi programok, történelem és fényképes ételkalauz.",
+  "start_url": "./#program",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#284e45",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
